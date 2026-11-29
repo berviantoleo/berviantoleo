@@ -56,7 +56,7 @@
 [![CD Foundation Ambassador 2024](https://images.credly.com/size/80x80/images/05aff0a3-28d1-4a2b-8f77-887ccf1a10e8/image.png)](https://www.credly.com/badges/23c0a13f-9538-4d2b-a2a1-f07710242860)
 [![Amazon Textract and .NET Workloads](https://images.credly.com/size/80x80/images/4c080efa-4375-4f88-836b-5b62a2c16c5d/image.png)](https://www.credly.com/badges/5a8c1c63-c1de-485e-9f21-c49f86a160e7)
 [![Amazon Rekognition and .NET Workloads](https://images.credly.com/size/80x80/images/97f12235-506f-4fbf-a9ff-23c8c5042d2e/image.png)](https://www.credly.com/badges/24ecd3dc-ea87-443e-ac28-c2c7b5b00511)
-[![AWS Certified DevOps Engineer – Professional](https://images.credly.com/size/80x80/images/bd31ef42-d460-493e-8503-39592aaf0458/image.png)](https://www.credly.com/badges/4c86ceb5-eda9-4240-be9c-137025ff1f00)
+[![AWS Certified DevOps Engineer – Professional](https://images.credly.com/size/80x80/images/bd31ef42-d460-493e-8503-39592aaf0458/image.png)](https://www.credly.com/badges/5417d23e-ddca-4777-916c-19fe7c6ffa9e)
 [![HashiCorp Certified: Terraform Associate (003)](https://images.credly.com/size/80x80/images/0dc62494-dc94-469a-83af-e35309f27356/blob)](https://www.credly.com/badges/6b7fcc9a-8f41-407b-8d27-db56c6ef1d07)
 <!--END_SECTION:badges-->
 
