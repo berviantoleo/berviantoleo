@@ -12,7 +12,7 @@
 <!--START_SECTION:badges-->
 [![IBM Influencer 2026](https://images.credly.com/size/80x80/images/5df0c934-baa6-4eaf-a58f-74045ffb4a42/Influencer_2026.png)](https://www.credly.com/badges/fa4e2aaa-9ca8-49db-8008-200579944dd5)
 [![Understanding Cisco Data Center Foundations](https://images.credly.com/size/80x80/images/ae010caf-f6d0-45d0-8665-a9dc631021f0/blob)](https://www.credly.com/badges/007f9219-1d9c-46b5-b6a6-6930d782ebf4)
-[![HashiCorp Certified: Vault Associate (003)](https://images.credly.com/size/80x80/images/a366e439-0eee-419b-a6fd-48b7807c9035/blob)](https://www.credly.com/badges/85116c72-da56-4d62-a732-ce80c7ae7707)
+[![HashiCorp Certified: Vault Associate (003)](https://images.credly.com/size/80x80/images/b84d57ba-ca59-432e-a5e5-d4cafc63c25b/blob)](https://www.credly.com/badges/85116c72-da56-4d62-a732-ce80c7ae7707)
 [![IBM Advocate 2026](https://images.credly.com/size/80x80/images/90f87bfa-ca6a-4a82-9d5b-ef574883c28e/Advocate_2026.png)](https://www.credly.com/badges/b166e96a-309c-4f92-bbab-cd242c2735d7)
 [![IBM Bob Advocate 2026](https://images.credly.com/size/80x80/images/19a109d9-6a16-4a57-b246-969617103920/Advocate_Bob.png)](https://www.credly.com/badges/903e5dae-7751-419e-acd3-24ed47c57c53)
 [![IBM Contributor 2026](https://images.credly.com/size/80x80/images/277a0aca-64a1-4c6e-ab91-cdba845a2335/Contributor_2026.png)](https://www.credly.com/badges/b0ab60f0-86b9-4446-9dab-5a5da20ab7e7)
